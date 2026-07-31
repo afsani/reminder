@@ -11,7 +11,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     // Validasi nomor WhatsApp Indonesia
     // Boleh: 08xxxxxxxxx atau 628xxxxxxxxx
-    // Tidak boleh: 62 selain 628, nomor pendek, atau nomor tanpa awalan 08/628
     if (!preg_match('/^(08[0-9]{9,11}|628[0-9]{8,11})$/', $wa)) {
         echo "<script>
             alert('Nomor WhatsApp harus diawali 08 atau 628 dan minimal 11 digit.');

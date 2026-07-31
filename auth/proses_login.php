@@ -23,7 +23,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         $data = $result->fetch_assoc();
 
-        // CEK PASSWORD (sementara pakai plaintext dulu biar aman)
+        // CEK PASSWORD 
         if ($password == $data['password']) {
 
             // SET SESSION
